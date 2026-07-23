@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — AVID India</title>
+<meta name="description" content="Get in touch with AVID India — offices across Mumbai, Delhi, Bangalore, Chennai, Hyderabad, Kolkata, and Dubai.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="wordmark">AVID</a>
+  <ul class="links">
+    <li><a href="work.html">Work</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="industries.html">Industries</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="current">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="work.html">Work</a>
+  <a href="services.html">Services</a>
+  <a href="industries.html">Industries</a>
+  <a href="about.html">About</a>
+  <a href="contact.html" class="current">Contact</a>
+</div>
+
+<section style="padding-top:160px; border-top:none;">
+  <div class="wrap">
+    <div class="eyebrow" data-reveal>Contact</div>
+    <h2 class="section-title" style="font-size:clamp(32px,4.5vw,48px);" data-reveal>One path in. No routing decision left to you.</h2>
+    <p class="lead" data-reveal>Tell us about the space — we'll route it to the right team.</p>
+
+    <div class="contact-info-grid" data-reveal>
+      <div class="contact-info-cell"><div class="k">Phone</div><a class="v" href="tel:18001204838">1800 120 4838</a></div>
+      <div class="contact-info-cell"><div class="k">Email</div><a class="v" href="mailto:mail@avidindia.in">mail@avidindia.in</a></div>
+      <div class="contact-info-cell"><div class="k">Offices</div><div class="v">Mumbai · Delhi · Bangalore · Chennai · Hyderabad · Kolkata · Dubai</div></div>
+    </div>
+
+    <form class="form-grid" data-reveal onsubmit="return false;">
+      <div class="field"><label for="name">Name</label><input id="name" type="text" required></div>
+      <div class="field"><label for="company">Company</label><input id="company" type="text"></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" required></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" type="tel"></div>
+      <div class="field full"><label for="interest">What are you looking to build?</label>
+        <select id="interest">
+          <option>AV Systems Integration</option>
+          <option>Conference Rooms</option>
+          <option>Auditoriums</option>
+          <option>Control Rooms / NOC</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field full"><label for="message">Message</label><textarea id="message" rows="5"></textarea></div>
+      <div class="field full form-submit"><button type="submit" class="cta" style="cursor:pointer;">Send message</button></div>
+    </form>
+
+    <div class="disclosure" data-reveal>
+      <strong>Template note —</strong> this form isn't wired to a backend yet — it's a static
+      layout demonstrating the intended flow. Wire it to AVID's CRM or an email endpoint before launch.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="site-footer-grid">
+      <div>
+        <div class="wordmark">AVID</div>
+        <p>Enterprise AV systems integration — boardrooms, auditoriums, and control rooms, engineered end to end.</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul><li><a href="work.html">Work</a></li><li><a href="services.html">Services</a></li><li><a href="industries.html">Industries</a></li><li><a href="about.html">About</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="about.html">Who We Are</a></li><li><a href="about.html#recognition">Careers</a></li><li><a href="about.html#recognition">News &amp; Press</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:18001204838">1800 120 4838</a></li><li><a href="mailto:mail@avidindia.in">mail@avidindia.in</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© AVID India. Concept redesign — not the live production site.</span>
+      <span>Mumbai · Delhi · Bangalore · Chennai · Hyderabad · Kolkata · Dubai</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
